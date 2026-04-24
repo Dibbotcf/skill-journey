@@ -1,0 +1,10 @@
+/* Payload CMS Admin Custom Styles — Skill Journey branding */
+:root {
+  --theme-bg: #0A0A0F;
+  --theme-elevation-0: #111118;
+  --theme-elevation-50: #1A1A27;
+  --theme-elevation-100: #1F1F2E;
+  --theme-success-500: #10B981;
+  --theme-warning-500: #F59E0B;
+  --theme-error-500: #EF4444;
+}
